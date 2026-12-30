@@ -1,0 +1,6 @@
+{
+  "name": "Solenne Eyewear",
+  "description": "Curated sunglasses and optical eyewear storefront offering UV400 frames at Rs. 1,499, Rs. 1,999, Rs. 2,500, Rs. 3,000, and Rs. 4,999 with Cash on Delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
